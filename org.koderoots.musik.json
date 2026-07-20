@@ -15,14 +15,16 @@
     {
       "name": "musik",
       "buildsystem": "cmake-ninja",
-      "config-opts": ["-DCMAKE_BUILD_TYPE=Release"],
+      "config-opts": [
+        "-DCMAKE_BUILD_TYPE=Release"
+      ],
       "builddir": true,
       "sources": [
         {
           "type": "git",
           "url": "https://github.com/KodeRoots/Musik.git",
-          "tag": "0.1.2",
-          "commit": "e037e2119f6dd52700241cddda16311509e4db82"
+          "tag": "0.2.0",
+          "commit": "183074e8025b28107ac08730260a22e472305635"
         }
       ]
     }
